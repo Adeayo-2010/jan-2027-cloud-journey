@@ -5,7 +5,7 @@
 - **Location /Timezone:** Port Harcourt, WAT (UTC+1)
 - **Why   Cloud   &DevOps:** coding, critical thinking and new things.
 - **2027 Goal:** Visible growth and improvements.
-## Pre-Orientation Toolkit Check
+## App Idea
 - Git: (paster output of 'git --version')
 - node. js:  (paste output of 'node --version')
 - OS & Terminal: e.g. Windows 11 + Git Bash
