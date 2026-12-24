@@ -11,7 +11,7 @@
 - OS & Terminal: e.g. Windows 11 + Git Bash
 ## My Real App Idea(Draft)
 - **Problem:**  Oraganisation of tasks
-- **User:** Parents and Children
+- **User:** Parents and Teenagers
 - **First Feature:** List of tasks and check boxes
 ## Learning Log
 | Week | Topic | Proof / Link |
