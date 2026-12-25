@@ -3,15 +3,15 @@
 ## About Me
 - **Name:** Adeayo Idowu
 - **Location /Timezone:** Port Harcourt, WAT (UTC+1)
-- **Why   Cloud   &DevOps:** coding, critical thinking and new things.
-- **2027 Goal:** Visible growth and improvements.
+- **Why   Cloud   &DevOps:** I am looking forward to building a solid foundation in this field and becoming a full fledged professional one day
+- **2027 Goal:** A solid know-how in the technical field, and a solid foundation in coding
 ## Pre-Orientation Toolkit Check
-- Git: (paster output of 'git --version')
-- node. js:  (paste output of 'node --version')
-- OS & Terminal: e.g. Windows 11 + Git Bash
+- Git: 2.56.1.windows.2
+- node. js: v26.15.1
+- OS & Terminal: Windows 10 Pro + Git Bash
 ## My Real App Idea(Draft)
-- **Problem:**  Oraganisation of tasks
-- **User:** Parents and Children
+- **Problem:**  The inability to keep track of pending tasks both immediate and in the long run
+- **User:** Any individual looking for a way to keep track and record of multiple tasks
 - **First Feature:** List of tasks and check boxes
 ## Learning Log
 | Week | Topic | Proof / Link |
