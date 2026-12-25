@@ -6,7 +6,7 @@
 - **Why   Cloud   &DevOps:** I am looking forward to building a solid foundation in this field and becoming a full fledged professional one day
 - **2027 Goal:** A solid know-how in the technical field, and a solid foundation in coding
 ## Pre-Orientation Toolkit Check
-- Git: 2.56.1.windows.2
+- Git version: 2.56.1.windows.2
 - node. js: v26.15.1
 - OS & Terminal: Windows 10 Pro + Git Bash
 ## My Real App Idea(Draft)
